@@ -1,0 +1,25 @@
+# ── Build output ──
+**/bin/
+**/obj/
+
+# ── Publish output ──
+VirtualPlayer-v1.0/
+
+# ── IDE / Editor user config ──
+.vs/
+*.suo
+*.user
+*.code-workspace
+.idea/
+*.DotSettings
+*.DotSettings.user
+.vscode/
+
+# ── OS ephemera ──
+Thumbs.db
+.DS_Store
+*.swp
+*~
+
+# ── NuGet (keep nuget.config if shared; ignore local overrides) ──
+**/NuGet.config
